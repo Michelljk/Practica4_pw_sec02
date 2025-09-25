@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ejercicio Final – Guía 4</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Mi Recordatorio Semanal</h1>
+        <p>Haz clic en un día de la semana para ver la actividad programada.</p>
+
+        
+        <div class="dias-semana">
+            <button onclick="mostrarActividad('Lunes', 'Atender un cliente específico.')">Lunes</button>
+            <button onclick="mostrarActividad('Martes', 'Visitar una agencia fuera de la ciudad.')">Martes</button>
+            <button onclick="mostrarActividad('Miércoles', 'Llevar a mi hija al ballet.')">Miércoles</button>
+            <button onclick="mostrarActividad('Jueves', 'Priorizar entregas de desarrollo.')">Jueves</button>
+            <button onclick="mostrarActividad('Viernes', 'Atender problemas de manera remota.')">Viernes</button>
+            <button onclick="mostrarActividad('Sábado', 'Hacer lo que mi esposa quiera.')">Sábado</button>
+            <button onclick="mostrarActividad('Domingo', '¡Día libre! Hoy puedo descansar.')">Domingo</button>
+        </div>
+
+        
+        <div id="recordatorio" class="recordatorio-area">
+            <p>Selecciona un día para comenzar.</p>
+        </div>
+    </div>
+
+    
+    <script src="script.js"></script>
+
+</body>
+</html>

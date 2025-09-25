@@ -1,0 +1,97 @@
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background: linear-gradient(-45deg, #1f1b41, #26225a, #4e4e84, #492f62, #91466d);
+    background-size: 400% 400%;
+    animation: gradientAnimation 15s ease infinite;
+    
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    color: #fff; 
+}
+
+
+@keyframes gradientAnimation {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+
+.container {
+    background: rgba(10, 25, 47, 0.8);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 2rem 3rem;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 600px;
+    width: 90%;
+}
+
+
+h1 {
+    color: #fff;
+    margin-bottom: 0.5rem;
+}
+
+p {
+    color: #c5c6c7;
+    margin-bottom: 2rem;
+}
+
+
+.dias-semana {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    margin-bottom: 2rem;
+}
+
+
+.dias-semana button {
+    padding: 12px 20px;
+    border: none;
+    background-color: #8a2be2;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 1rem;
+    font-weight: 600;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+
+.dias-semana button:hover {
+    background-color: #9932cc;
+    transform: translateY(-2px);
+}
+
+
+.recordatorio-area {
+    margin-top: 20px;
+    padding: 20px;
+    background-color: rgba(0, 0, 0, 0.3);
+    border-radius: 8px;
+    border-left: 5px solid #8a2be2;
+    min-height: 60px;
+    text-align: left;
+    transition: background-color 0.3s;
+}
+
+.recordatorio-area h2 {
+    margin-top: 0;
+    color: #9932cc;
+}
